@@ -1,0 +1,7 @@
+Cloudflare Quick Tunnels (no password prompt):
+Frontend (4173): https://rrp-families-article-declined.trycloudflare.com (HTTP 000)
+Backend  (8000): https://ronald-magnificent-freight-screensaver.trycloudflare.com (health HTTP 000)
+
+Logs:
+  Frontend CF log: /root/tnp_platform/frontend/cf4173.log
+  Backend  CF log: /root/tnp_platform/backend/cf8000.log

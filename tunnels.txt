@@ -1,0 +1,7 @@
+Temporary public links (LocalTunnel):
+Frontend (4173): https://stupid-bats-accept.loca.lt
+Backend  (8000): https://swift-peas-join.loca.lt
+
+Logs:
+  Frontend LT log: /root/tnp_platform/frontend/lt4173.log
+  Backend  LT log: /root/tnp_platform/backend/lt8000.log
